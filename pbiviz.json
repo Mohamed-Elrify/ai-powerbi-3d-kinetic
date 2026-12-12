@@ -1,28 +1,26 @@
 {
-    "visual":  {
-                   "name":  "AIPowerBI3DKinetic",
-                   "displayName":  "AI-Power BI-3D Kinetic",
-                   "guid":  "AIPowerBI3DKineticV3",
-                   "visualClassName":  "Visual",
-                   "version":  "3.1.0.0",
-                   "description":  "3D Kinetic Sankey \u0026 Energy Ribbons Visual",
-                   "supportUrl":  "https://www.linkedin.com/in/mohamed-elrify/",
-                   "gitHubUrl":  ""
-               },
-    "apiVersion":  "5.11.1",
-    "author":  {
-                   "name":  "Mohamed Elrify",
-                   "email":  "mohamed.elrify@gmail.com"
-               },
-    "assets":  {
-                   "icon":  "assets/icon.png"
-               },
-    "externalJS":  null,
-    "style":  "style/visual.less",
-    "capabilities":  "capabilities.json",
-    "dependencies":  null,
-    "stringResources":  [
-
-                        ],
-    "version":  "3.1.0.0"
+    "visual": {
+        "name": "AIPowerBI3DKinetic",
+        "displayName": "AI-Power BI-3D Kinetic",
+        "guid": "AIPowerBI3DKineticV3",
+        "visualClassName": "Visual",
+        "version": "3.2.0.0",
+        "description": "3D Kinetic Sankey & Energy Ribbons Visual",
+        "supportUrl": "https://www.linkedin.com/in/mohamed-elrify/",
+        "gitHubUrl": ""
+    },
+    "apiVersion": "5.11.1",
+    "author": {
+        "name": "Mohamed Elrify",
+        "email": "mohamed.elrify@gmail.com"
+    },
+    "assets": {
+        "icon": "assets/icon.png"
+    },
+    "externalJS": null,
+    "style": "style/visual.less",
+    "capabilities": "capabilities.json",
+    "dependencies": null,
+    "stringResources": [],
+    "version": "3.2.0.0"
 }

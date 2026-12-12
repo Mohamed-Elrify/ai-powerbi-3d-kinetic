@@ -3,7 +3,7 @@
 A 3D kinetic Power BI custom visual for storytelling across product, market, stock, sales, and margin.
 
 ## Files
-- `dist/AIPowerBI3DKineticV3.3.1.0.0.pbiviz` - visual package (import into Power BI Desktop)
+- `dist/AIPowerBI3DKineticV3.3.2.0.0.pbiviz` - visual package (import into Power BI Desktop)
 - `sample-data/AI-PowerBI-3D-Sample-Data.xlsx` - sample dataset (one sheet)
 
 ## Quick start
