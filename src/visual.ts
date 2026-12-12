@@ -214,7 +214,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     titleEl.id = "ai3d-title";
     titleEl.textContent = "AI-Power BI-3D";
     titleEl.style.cssText =
-      "font-size:24px;font-weight:800;color:#1e293b;letter-spacing:0.3px;";
+      "font-size:30px;font-weight:800;color:#1e293b;letter-spacing:0.3px;";
     titleLine.appendChild(titleEl);
 
     const authorPill = document.createElement("button");
@@ -222,11 +222,11 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     authorPill.type = "button";
     authorPill.title = LINKEDIN_URL;
     authorPill.style.cssText =
-      "display:inline-flex;align-items:center;gap:6px;background:#ffffff;border:1px solid #cbd5e1;border-radius:14px;padding:4px 12px;font-size:15px;font-weight:700;color:#1e6fd9;cursor:pointer;box-shadow:0 1px 3px rgba(15,23,42,0.06);";
+      "display:inline-flex;align-items:center;gap:6px;background:#ffffff;border:1px solid #cbd5e1;border-radius:14px;padding:4px 12px;font-size:18px;font-weight:700;color:#1e6fd9;cursor:pointer;box-shadow:0 1px 3px rgba(15,23,42,0.06);";
     const inBadge = document.createElement("span");
     inBadge.textContent = "in";
     inBadge.style.cssText =
-      "background:#0a66c2;color:#ffffff;font-size:13px;font-weight:800;padding:1px 5px;border-radius:3px;";
+      "background:#0a66c2;color:#ffffff;font-size:16px;font-weight:800;padding:1px 5px;border-radius:3px;";
     const authorTxt = document.createElement("span");
     authorTxt.textContent = "Mohamed Elrify";
     authorPill.append(inBadge, authorTxt);
@@ -248,7 +248,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     this.resetBtn = document.createElement("button");
     this.resetBtn.type = "button";
     this.resetBtn.style.cssText =
-      "background:#ffffff;border:1px solid #cbd5e1;border-radius:16px;padding:6px 14px;font-size:15px;font-weight:600;color:#334155;cursor:pointer;box-shadow:0 1px 4px rgba(15,23,42,0.06);";
+      "background:#ffffff;border:1px solid #cbd5e1;border-radius:16px;padding:6px 14px;font-size:18px;font-weight:600;color:#334155;cursor:pointer;box-shadow:0 1px 4px rgba(15,23,42,0.06);";
     this.resetBtn.addEventListener("click", () => {
       this.spherical = { theta: -0.08, phi: 0.90, radius: 46 };
       this.targetPoint.set(2.3, 1.1, 0.4);
@@ -265,7 +265,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     this.lensBtn = document.createElement("button");
     this.lensBtn.type = "button";
     this.lensBtn.style.cssText =
-      "background:#1e6fd9;border:1px solid #1e6fd9;border-radius:16px;padding:6px 14px;font-size:15px;font-weight:700;color:#ffffff;cursor:pointer;box-shadow:0 1px 4px rgba(15,23,42,0.1);";
+      "background:#1e6fd9;border:1px solid #1e6fd9;border-radius:16px;padding:6px 14px;font-size:18px;font-weight:700;color:#ffffff;cursor:pointer;box-shadow:0 1px 4px rgba(15,23,42,0.1);";
     this.lensBtn.addEventListener("click", () => {
       this.manualLensOverride = this.activeLens === "margin" ? "reservation" : "margin";
       this.activeLens = this.manualLensOverride;
@@ -282,7 +282,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     this.themeBtn = document.createElement("button");
     this.themeBtn.type = "button";
     this.themeBtn.style.cssText =
-      "background:#ffffff;border:1px solid #cbd5e1;border-radius:16px;padding:6px 14px;font-size:15px;font-weight:600;color:#334155;cursor:pointer;box-shadow:0 1px 4px rgba(15,23,42,0.06);";
+      "background:#ffffff;border:1px solid #cbd5e1;border-radius:16px;padding:6px 14px;font-size:18px;font-weight:600;color:#334155;cursor:pointer;box-shadow:0 1px 4px rgba(15,23,42,0.06);";
     this.themeBtn.addEventListener("click", () => {
       this.isDark = !this.isDark;
       this.applyThemeChrome();
@@ -299,7 +299,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     this.langBtn = document.createElement("button");
     this.langBtn.type = "button";
     this.langBtn.style.cssText =
-      "background:#ffffff;border:1px solid #1e6fd9;border-radius:16px;padding:6px 14px;font-size:15px;font-weight:700;color:#1e6fd9;cursor:pointer;box-shadow:0 1px 4px rgba(15,23,42,0.06);";
+      "background:#ffffff;border:1px solid #1e6fd9;border-radius:16px;padding:6px 14px;font-size:18px;font-weight:700;color:#1e6fd9;cursor:pointer;box-shadow:0 1px 4px rgba(15,23,42,0.06);";
     this.langBtn.addEventListener("click", () => {
       this.lang = this.lang === "en" ? "ar" : "en";
       this.cardHost.style.display = "none";
@@ -327,7 +327,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
 
     this.storyBanner = document.createElement("div");
     this.storyBanner.style.cssText =
-      "align-self:flex-start;background:rgba(255,255,255,0.95);border-left:4px solid #1e6fd9;border-radius:6px;padding:7px 12px;font-size:15px;font-weight:600;color:#334155;box-shadow:0 2px 6px rgba(15,23,42,0.06);max-width:calc(100% - 260px);line-height:1.35;";
+      "align-self:flex-start;background:rgba(255,255,255,0.95);border-left:4px solid #1e6fd9;border-radius:6px;padding:9px 14px;font-size:18px;font-weight:600;color:#334155;box-shadow:0 2px 6px rgba(15,23,42,0.06);max-width:calc(100% - 260px);line-height:1.35;";
     headerWrap.appendChild(this.storyBanner);
 
     this.root.appendChild(headerWrap);
@@ -339,12 +339,12 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
 
     this.legendHost = document.createElement("div");
     this.legendHost.style.cssText =
-      "position:absolute;bottom:10px;left:14px;background:rgba(255,255,255,0.96);border:1px solid #cbd5e1;border-radius:10px;padding:10px 14px;font-size:14px;color:#334155;max-width:340px;box-shadow:0 3px 10px rgba(15,23,42,0.07);z-index:10;";
+      "position:absolute;bottom:10px;left:14px;background:rgba(255,255,255,0.96);border:1px solid #cbd5e1;border-radius:10px;padding:12px 16px;font-size:17px;color:#334155;max-width:340px;box-shadow:0 3px 10px rgba(15,23,42,0.07);z-index:10;";
     this.root.appendChild(this.legendHost);
 
     this.hintPill = document.createElement("div");
     this.hintPill.style.cssText =
-      "position:absolute;bottom:10px;right:14px;background:rgba(255,255,255,0.96);border:1px solid #cbd5e1;border-radius:16px;padding:8px 14px;font-size:15px;font-weight:600;color:#475569;box-shadow:0 2px 6px rgba(15,23,42,0.06);z-index:10;";
+      "position:absolute;bottom:10px;right:14px;background:rgba(255,255,255,0.96);border:1px solid #cbd5e1;border-radius:16px;padding:8px 14px;font-size:18px;font-weight:600;color:#475569;box-shadow:0 2px 6px rgba(15,23,42,0.06);z-index:10;";
     this.root.appendChild(this.hintPill);
 
     this.cardHost = document.createElement("div");
@@ -354,7 +354,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
 
     this.hoverTip = document.createElement("div");
     this.hoverTip.style.cssText =
-      "display:none;position:absolute;pointer-events:none;background:rgba(15,23,42,0.92);color:#f8fafc;border-radius:8px;padding:8px 12px;font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,0.2);z-index:30;transform:translate(12px,-50%);";
+      "display:none;position:absolute;pointer-events:none;background:rgba(15,23,42,0.92);color:#f8fafc;border-radius:8px;padding:8px 12px;font-size:18px;font-weight:600;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,0.2);z-index:30;transform:translate(12px,-50%);";
     this.root.appendChild(this.hoverTip);
 
     this.applyThemeChrome();
@@ -634,7 +634,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
 
     const titleSpan = document.createElement("span");
     titleSpan.textContent = this.t("TIME FILTER", "\u0641\u0644\u062a\u0631 \u0627\u0644\u0641\u062a\u0631\u0629");
-    titleSpan.style.cssText = "font-size:14px;font-weight:800;letter-spacing:0.3px;color:#1e6fd9;";
+    titleSpan.style.cssText = "font-size:17px;font-weight:800;letter-spacing:0.3px;color:#1e6fd9;";
     headerRow.appendChild(titleSpan);
 
     if (this.selectedYears.size > 0 || this.selectedMonths.size > 0) {
@@ -642,7 +642,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
       clearBtn.type = "button";
       clearBtn.textContent = this.t("Clear", "\u0645\u0633\u062d");
       clearBtn.style.cssText =
-        "background:#fee2e2;color:#b91c1c;border:none;border-radius:8px;padding:3px 9px;font-size:13px;font-weight:700;cursor:pointer;";
+        "background:#fee2e2;color:#b91c1c;border:none;border-radius:8px;padding:3px 9px;font-size:16px;font-weight:700;cursor:pointer;";
       clearBtn.addEventListener("click", () => {
         this.selectedYears.clear();
         this.selectedMonths.clear();
@@ -659,7 +659,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
         "Drag Year & Month fields into Visualizations to filter here.",
         "\u0627\u0633\u062d\u0628 \u062d\u0642\u0644\u064a \u0627\u0644\u0633\u0646\u0629 \u0648\u0627\u0644\u0634\u0647\u0631 \u0641\u064a \u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0644\u0644\u062a\u0635\u0641\u064a\u0629 \u0647\u0646\u0627."
       );
-      emptyMsg.style.cssText = "font-size:14px;line-height:1.45;opacity:0.8;";
+      emptyMsg.style.cssText = "font-size:17px;line-height:1.45;opacity:0.8;";
       this.timeFilterHost.appendChild(emptyMsg);
       return;
     }
@@ -667,7 +667,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     if (this.hasYearRole && this.availableYears.length > 0) {
       const yLbl = document.createElement("div");
       yLbl.textContent = this.t("YEAR", "\u0627\u0644\u0633\u0646\u0629");
-      yLbl.style.cssText = "font-size:13px;font-weight:800;opacity:0.8;margin-bottom:5px;";
+      yLbl.style.cssText = "font-size:16px;font-weight:800;opacity:0.8;margin-bottom:5px;";
       this.timeFilterHost.appendChild(yLbl);
 
       const yGrid = document.createElement("div");
@@ -704,7 +704,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     if (this.hasMonthRole && this.availableMonths.length > 0) {
       const mLbl = document.createElement("div");
       mLbl.textContent = this.t("MONTH", "\u0627\u0644\u0634\u0647\u0631");
-      mLbl.style.cssText = "font-size:13px;font-weight:800;opacity:0.8;margin-bottom:5px;";
+      mLbl.style.cssText = "font-size:16px;font-weight:800;opacity:0.8;margin-bottom:5px;";
       this.timeFilterHost.appendChild(mLbl);
 
       const mGrid = document.createElement("div");
@@ -745,10 +745,10 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     btn.type = "button";
     btn.textContent = label;
     btn.style.cssText = active
-      ? "background:#1e6fd9;color:#ffffff;border:1px solid #1e6fd9;border-radius:7px;padding:5px 7px;font-size:13px;font-weight:700;cursor:pointer;text-align:center;"
+      ? "background:#1e6fd9;color:#ffffff;border:1px solid #1e6fd9;border-radius:7px;padding:5px 7px;font-size:16px;font-weight:700;cursor:pointer;text-align:center;"
       : this.isDark
-        ? "background:#0f172a;color:#cbd5e1;border:1px solid #334155;border-radius:7px;padding:5px 7px;font-size:13px;font-weight:600;cursor:pointer;text-align:center;"
-        : "background:#f1f5f9;color:#334155;border:1px solid #cbd5e1;border-radius:7px;padding:5px 7px;font-size:13px;font-weight:600;cursor:pointer;text-align:center;";
+        ? "background:#0f172a;color:#cbd5e1;border:1px solid #334155;border-radius:7px;padding:5px 7px;font-size:16px;font-weight:600;cursor:pointer;text-align:center;"
+        : "background:#f1f5f9;color:#334155;border:1px solid #cbd5e1;border-radius:7px;padding:5px 7px;font-size:16px;font-weight:600;cursor:pointer;text-align:center;";
     btn.addEventListener("click", onClick);
     return btn;
   }
@@ -1690,18 +1690,18 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
   ): void {
     const el = document.createElement("div");
     el.style.cssText = this.isDark
-      ? `position:absolute;transform:translate(6px,-50%);background:rgba(30,41,59,0.96);color:#f1f5f9;border-left:3px solid ${accentHex};border-top:1px solid #334155;border-right:1px solid #334155;border-bottom:1px solid #334155;padding:3px 8px;border-radius:6px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,0.28);line-height:1.25;`
-      : `position:absolute;transform:translate(6px,-50%);background:rgba(255,255,255,0.97);color:#1e293b;border-left:3px solid ${accentHex};border-top:1px solid #cbd5e1;border-right:1px solid #cbd5e1;border-bottom:1px solid #cbd5e1;padding:3px 8px;border-radius:6px;white-space:nowrap;box-shadow:0 2px 8px rgba(15,23,42,0.1);line-height:1.25;`;
+      ? `position:absolute;transform:translate(6px,-50%);background:rgba(30,41,59,0.96);color:#f1f5f9;border-left:3px solid ${accentHex};border-top:1px solid #334155;border-right:1px solid #334155;border-bottom:1px solid #334155;padding:5px 10px;border-radius:6px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,0.28);line-height:1.25;`
+      : `position:absolute;transform:translate(6px,-50%);background:rgba(255,255,255,0.97);color:#1e293b;border-left:3px solid ${accentHex};border-top:1px solid #cbd5e1;border-right:1px solid #cbd5e1;border-bottom:1px solid #cbd5e1;padding:5px 10px;border-radius:6px;white-space:nowrap;box-shadow:0 2px 8px rgba(15,23,42,0.1);line-height:1.25;`;
 
     const topLine = document.createElement("div");
     topLine.textContent = this.shortText(name, 14);
-    topLine.style.cssText = "font-size:14px;font-weight:800;";
+    topLine.style.cssText = "font-size:17px;font-weight:800;";
 
     const botLine = document.createElement("div");
     botLine.textContent = subText;
     botLine.style.cssText = this.isDark
-      ? "font-size:13px;font-weight:700;color:#93c5fd;"
-      : `font-size:13px;font-weight:700;color:${accentHex};`;
+      ? "font-size:16px;font-weight:700;color:#93c5fd;"
+      : `font-size:16px;font-weight:700;color:${accentHex};`;
 
     el.append(topLine, botLine);
     this.labelsLayer.appendChild(el);
@@ -1710,7 +1710,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
       el,
       anchor,
       column: "gateway",
-      minGap: 48,
+      minGap: 58,
       screenX: 0,
       screenY: 0,
       visible: true
@@ -1732,14 +1732,14 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     cards.forEach(c => {
       const box = document.createElement("div");
       box.style.cssText = this.isDark
-        ? "background:#1e293b;border:1px solid #334155;color:#f1f5f9;border-radius:8px;padding:7px 12px;min-width:130px;box-shadow:0 2px 8px rgba(0,0,0,0.25);"
-        : "background:#ffffff;border:1px solid #cbd5e1;color:#1e293b;border-radius:8px;padding:7px 12px;min-width:130px;box-shadow:0 2px 6px rgba(15,23,42,0.06);";
+        ? "background:#1e293b;border:1px solid #334155;color:#f1f5f9;border-radius:8px;padding:9px 14px;min-width:150px;box-shadow:0 2px 8px rgba(0,0,0,0.25);"
+        : "background:#ffffff;border:1px solid #cbd5e1;color:#1e293b;border-radius:8px;padding:9px 14px;min-width:150px;box-shadow:0 2px 6px rgba(15,23,42,0.06);";
       const val = document.createElement("div");
       val.textContent = c.value;
-      val.style.cssText = "font-size:20px;font-weight:800;line-height:1.2;";
+      val.style.cssText = "font-size:24px;font-weight:800;line-height:1.2;";
       const lbl = document.createElement("div");
       lbl.textContent = c.label;
-      lbl.style.cssText = "font-size:13px;font-weight:600;color:#64748b;letter-spacing:0.3px;margin-top:3px;";
+      lbl.style.cssText = "font-size:16px;font-weight:600;color:#64748b;letter-spacing:0.3px;margin-top:3px;";
       box.append(val, lbl);
       this.kpiHost.appendChild(box);
     });
@@ -1752,7 +1752,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
       this.activeLens === "margin"
         ? this.t("BALANCED SPECTRUM = GROSS MARGIN %", "\u0627\u0644\u0637\u064a\u0641 \u0627\u0644\u0645\u062a\u0632\u0646 = \u0647\u0627\u0645\u0634 \u0627\u0644\u0631\u0628\u062d %")
         : this.t("BALANCED SPECTRUM = RESERVATION %", "\u0627\u0644\u0637\u064a\u0641 \u0627\u0644\u0645\u062a\u0632\u0646 = \u0646\u0633\u0628\u0629 \u0627\u0644\u062d\u062c\u0632 %");
-    title.style.cssText = "font-size:13px;font-weight:800;letter-spacing:0.2px;margin-bottom:6px;";
+    title.style.cssText = "font-size:16px;font-weight:800;letter-spacing:0.2px;margin-bottom:6px;";
     this.legendHost.appendChild(title);
 
     const bar = document.createElement("div");
@@ -1761,7 +1761,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
 
     const scaleRow = document.createElement("div");
     scaleRow.style.cssText =
-      "display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:5px;direction:ltr;";
+      "display:flex;justify-content:space-between;font-size:16px;font-weight:700;margin-bottom:5px;direction:ltr;";
 
     const midVal = (minVal + maxVal) / 2;
     const leftSpan = document.createElement("span");
@@ -1783,7 +1783,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
       "Core height = stock \u2022 Ribbon width & pulse = sales flow.",
       "\u0627\u0631\u062a\u0641\u0627\u0639 \u0627\u0644\u0646\u0648\u0627\u0629 = \u0627\u0644\u0645\u062e\u0632\u0648\u0646 \u2022 \u0633\u064f\u0645\u0643 \u0627\u0644\u0634\u0631\u064a\u0637 = \u062d\u062c\u0645 \u0627\u0644\u0645\u0628\u064a\u0639\u0627\u062a."
     );
-    note.style.cssText = "font-size:13px;line-height:1.4;opacity:0.85;";
+    note.style.cssText = "font-size:16px;line-height:1.4;opacity:0.85;";
     this.legendHost.appendChild(note);
   }
 
@@ -1794,14 +1794,14 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
 
     const h = document.createElement("div");
     h.textContent = title;
-    h.style.cssText = "font-size:18px;font-weight:800;color:#1e6fd9;";
+    h.style.cssText = "font-size:22px;font-weight:800;color:#1e6fd9;";
     headRow.appendChild(h);
 
     const closeBtn = document.createElement("button");
     closeBtn.type = "button";
     closeBtn.textContent = "\u2715";
     closeBtn.style.cssText =
-      "background:transparent;border:none;color:#64748b;font-size:16px;font-weight:800;cursor:pointer;padding:0 2px;";
+      "background:transparent;border:none;color:#64748b;font-size:20px;font-weight:800;cursor:pointer;padding:0 2px;";
     closeBtn.addEventListener("click", () => {
       this.cardHost.style.display = "none";
       this.selectedFilterKey = null;
@@ -1813,7 +1813,7 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
     lines.forEach(txt => {
       const row = document.createElement("div");
       row.textContent = txt;
-      row.style.cssText = "font-size:15px;line-height:1.45;margin-top:4px;";
+      row.style.cssText = "font-size:18px;line-height:1.45;margin-top:4px;";
       this.cardHost.appendChild(row);
     });
 
@@ -1821,8 +1821,8 @@ export class Visual implements powerbi.extensibility.visual.IVisual {
       const actionBox = document.createElement("div");
       actionBox.textContent = actionNote;
       actionBox.style.cssText = this.isDark
-        ? "margin-top:8px;padding:7px 10px;background:#0f172a;border-radius:6px;font-size:14px;line-height:1.45;font-weight:700;color:#e2e8f0;"
-        : "margin-top:8px;padding:7px 10px;background:#f1f5f9;border-radius:6px;font-size:14px;line-height:1.45;font-weight:700;color:#1e293b;";
+        ? "margin-top:8px;padding:7px 10px;background:#0f172a;border-radius:6px;font-size:17px;line-height:1.45;font-weight:700;color:#e2e8f0;"
+        : "margin-top:8px;padding:7px 10px;background:#f1f5f9;border-radius:6px;font-size:17px;line-height:1.45;font-weight:700;color:#1e293b;";
       this.cardHost.appendChild(actionBox);
     }
 
