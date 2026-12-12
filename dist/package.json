@@ -1,0 +1,17 @@
+{
+		"version": "3.1.0.0",
+		"author": {"name":"Mohamed Elrify","email":"mohamed.elrify@gmail.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/AIPowerBI3DKineticV3.pbiviz.json"
+			}
+		],
+		"visual": {"name":"AIPowerBI3DKinetic","displayName":"AI-Power BI-3D Kinetic","guid":"AIPowerBI3DKineticV3","visualClassName":"Visual","version":"3.1.0.0","description":"3D Kinetic Sankey & Energy Ribbons Visual","supportUrl":"https://www.linkedin.com/in/mohamed-elrify/","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}

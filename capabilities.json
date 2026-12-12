@@ -1,0 +1,196 @@
+{
+    "dataRoles":  [
+                      {
+                          "displayName":  "Product (Category / Brand)",
+                          "name":  "productGroup",
+                          "kind":  "Grouping"
+                      },
+                      {
+                          "displayName":  "Market / Channel (Country)",
+                          "name":  "locationGroup",
+                          "kind":  "Grouping"
+                      },
+                      {
+                          "displayName":  "Stock on Hand",
+                          "name":  "stockOnHand",
+                          "kind":  "Measure"
+                      },
+                      {
+                          "displayName":  "Reserved Quantity",
+                          "name":  "reservedQty",
+                          "kind":  "Measure"
+                      },
+                      {
+                          "displayName":  "Sales Amount",
+                          "name":  "salesAmount",
+                          "kind":  "Measure"
+                      },
+                      {
+                          "displayName":  "Gross Margin",
+                          "name":  "grossMargin",
+                          "kind":  "Measure"
+                      },
+                      {
+                          "name":  "yearGroup",
+                          "kind":  "Grouping",
+                          "displayName":  "Year"
+                      },
+                      {
+                          "name":  "monthGroup",
+                          "kind":  "Grouping",
+                          "displayName":  "Month"
+                      }
+                  ],
+    "objects":  {
+                    "worldSettings":  {
+                                          "displayName":  "AI-Power BI-3D Settings",
+                                          "properties":  {
+                                                             "colorMetric":  {
+                                                                                 "displayName":  "Default Story Lens",
+                                                                                 "type":  {
+                                                                                              "enumeration":  [
+                                                                                                                  {
+                                                                                                                      "value":  "margin",
+                                                                                                                      "displayName":  "Profitability (Gross Margin %)"
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                      "value":  "reservation",
+                                                                                                                      "displayName":  "Fulfillment Risk (Reservation %)"
+                                                                                                                  }
+                                                                                                              ]
+                                                                                          }
+                                                                             },
+                                                             "vanSpeed":  {
+                                                                              "displayName":  "Fleet Animation Speed",
+                                                                              "type":  {
+                                                                                           "enumeration":  [
+                                                                                                               {
+                                                                                                                   "value":  "normal",
+                                                                                                                   "displayName":  "Normal"
+                                                                                                               },
+                                                                                                               {
+                                                                                                                   "value":  "fast",
+                                                                                                                   "displayName":  "Fast"
+                                                                                                               },
+                                                                                                               {
+                                                                                                                   "value":  "slow",
+                                                                                                                   "displayName":  "Slow"
+                                                                                                               }
+                                                                                                           ]
+                                                                                       }
+                                                                          },
+                                                             "currencySymbol":  {
+                                                                                    "displayName":  "Currency Symbol",
+                                                                                    "type":  {
+                                                                                                 "enumeration":  [
+                                                                                                                     {
+                                                                                                                         "value":  "$",
+                                                                                                                         "displayName":  "$ (USD)"
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "value":  "SAR ",
+                                                                                                                         "displayName":  "SAR"
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "value":  "EGP ",
+                                                                                                                         "displayName":  "EGP"
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "value":  "ط·آ£ط¢آ¢ط£آ¢أ¢â€ڑآ¬ط¹â€کط·آ¢ط¢آ¬",
+                                                                                                                         "displayName":  "ط·آ£ط¢آ¢ط£آ¢أ¢â€ڑآ¬ط¹â€کط·آ¢ط¢آ¬ (EUR)"
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "value":  "",
+                                                                                                                         "displayName":  "None"
+                                                                                                                     }
+                                                                                                                 ]
+                                                                                             }
+                                                                                },
+                                                             "lowColor":  {
+                                                                              "displayName":  "Risk / Low Margin Color",
+                                                                              "type":  {
+                                                                                           "fill":  {
+                                                                                                        "solid":  {
+                                                                                                                      "color":  true
+                                                                                                                  }
+                                                                                                    }
+                                                                                       }
+                                                                          },
+                                                             "highColor":  {
+                                                                               "displayName":  "Healthy / High Margin Color",
+                                                                               "type":  {
+                                                                                            "fill":  {
+                                                                                                         "solid":  {
+                                                                                                                       "color":  true
+                                                                                                                   }
+                                                                                                     }
+                                                                                        }
+                                                                           }
+                                                         }
+                                      }
+                },
+    "dataViewMappings":  [
+                             {
+                                 "table":  {
+                                               "rows":  {
+                                                            "select":  [
+                                                                           {
+                                                                               "for":  {
+                                                                                           "in":  "productGroup"
+                                                                                       }
+                                                                           },
+                                                                           {
+                                                                               "for":  {
+                                                                                           "in":  "locationGroup"
+                                                                                       }
+                                                                           },
+                                                                           {
+                                                                               "for":  {
+                                                                                           "in":  "stockOnHand"
+                                                                                       }
+                                                                           },
+                                                                           {
+                                                                               "for":  {
+                                                                                           "in":  "reservedQty"
+                                                                                       }
+                                                                           },
+                                                                           {
+                                                                               "for":  {
+                                                                                           "in":  "salesAmount"
+                                                                                       }
+                                                                           },
+                                                                           {
+                                                                               "for":  {
+                                                                                           "in":  "grossMargin"
+                                                                                       }
+                                                                           },
+                                                                           {
+                                                                               "for":  {
+                                                                                           "in":  "yearGroup"
+                                                                                       }
+                                                                           },
+                                                                           {
+                                                                               "for":  {
+                                                                                           "in":  "monthGroup"
+                                                                                       }
+                                                                           }
+                                                                       ],
+                                                            "dataReductionAlgorithm":  {
+                                                                                           "top":  {
+                                                                                                       "count":  2500
+                                                                                                   }
+                                                                                       }
+                                                        }
+                                           }
+                             }
+                         ],
+    "privileges":  [
+                       {
+                           "name":  "WebAccess",
+                           "essential":  false,
+                           "parameters":  [
+                                              "https://www.linkedin.com/*"
+                                          ]
+                       }
+                   ]
+}
